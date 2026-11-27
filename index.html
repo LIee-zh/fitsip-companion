@@ -905,7 +905,7 @@ function viewOverview(){
       ${rows.map(r => `
         <a class="station" href="#/${r[0]}">
           <span class="idx">${r[1]}</span>
-          <div><h3>${t(r[2])}</h3><p>${t(r[3])}</p></div>
+          <div><h2>${t(r[2])}</h2><p>${t(r[3])}</p></div>
           <span class="st-stat">${chip[r[0]]}</span>
           <span class="go">${t("ov_open")}</span>
         </a>`).join("")}
