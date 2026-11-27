@@ -97,7 +97,7 @@ main{padding:24px 0 56px}
 /* tables */
 table{width:100%;border-collapse:collapse;table-layout:fixed}
 th,.td{padding:10px 8px;border-bottom:1px solid var(--line-soft);text-align:left;font-size:13px;vertical-align:middle}
-th{font-size:10.5px;text-transform:uppercase;letter-spacing:.12em;color:var(--muted);border-bottom:1px solid var(--line);font-weight:800}
+th{font-size:11.5px;text-transform:uppercase;letter-spacing:.12em;color:var(--muted);border-bottom:1px solid var(--line);font-weight:800}
 td.r,th.r{text-align:right}
 td.c,th.c{text-align:center}
 .scroll{overflow-x:auto}
@@ -133,7 +133,7 @@ tr.tr-sel td:first-child{box-shadow:inset 3px 0 0 var(--orange)}
 .cap .n{font-size:11.5px;color:var(--muted);font-variant-numeric:tabular-nums;flex:0 0 auto}
 
 /* pills */
-.pill{display:inline-block;padding:2px 8px;border-radius:999px;font-size:10.5px;font-weight:800;letter-spacing:.06em;text-transform:uppercase}
+.pill{display:inline-block;padding:2px 8px;border-radius:999px;font-size:11.5px;font-weight:800;letter-spacing:.06em;text-transform:uppercase}
 .pill.ok{background:rgba(47,107,69,.12);color:var(--ok)}
 .pill.warn{background:rgba(176,122,18,.14);color:var(--warn)}
 .pill.dim{background:var(--line-soft);color:var(--muted)}
@@ -201,7 +201,7 @@ tr.tr-sel td:first-child{box-shadow:inset 3px 0 0 var(--orange)}
 .product b{font-size:13.5px;font-weight:800;line-height:1.25}
 .product span{font-size:11.5px;color:var(--muted);font-variant-numeric:tabular-nums}
 .product .badge{
-  position:absolute;top:8px;right:8px;background:var(--orange);color:#fff;font-size:10.5px;font-weight:900;
+  position:absolute;top:8px;right:8px;background:var(--orange);color:#fff;font-size:11.5px;font-weight:900;
   min-width:19px;height:19px;border-radius:999px;display:grid;place-items:center;padding:0 5px;
   font-variant-numeric:tabular-nums;letter-spacing:0;
 }
@@ -241,7 +241,7 @@ tr.tr-sel td:first-child{box-shadow:inset 3px 0 0 var(--orange)}
 .receipt-card{margin-top:14px}
 .receipt-line{display:flex;justify-content:space-between;gap:10px;font-size:12.5px;padding:5px 0;border-bottom:1px dashed var(--line-soft)}
 .receipt-meta{display:grid;grid-template-columns:auto 1fr;gap:3px 12px;margin-top:10px;font-size:12px}
-.receipt-meta span:first-child{color:var(--muted);text-transform:uppercase;letter-spacing:.1em;font-size:10.5px;font-weight:800}
+.receipt-meta span:first-child{color:var(--muted);text-transform:uppercase;letter-spacing:.1em;font-size:11.5px;font-weight:800}
 .sum3{display:grid;grid-template-columns:repeat(3,1fr);gap:0 14px;margin-top:2px}
 .sum3 .fig{padding:8px 0}
 .sum3 .fig .v{font-size:clamp(20px,4vw,28px)}
@@ -998,7 +998,7 @@ function viewMember(){
         <div class="scroll" style="${cls.length ? "" : "display:none"}">
           <table class="mtab">
             <colgroup><col style="width:15%"><col style="width:33%"><col style="width:18%"><col style="width:14%"><col style="width:20%"></colgroup>
-            <thead><tr><th>${t("s_time")}</th><th>${t("s_class")}</th><th>${t("s_coach")}</th><th>${t("m_cap")}</th><th></th></tr></thead>
+            <thead><tr><th>${t("s_time")}</th><th>${t("s_class")}</th><th>${t("s_coach")}</th><th>${t("m_cap")}</th><th class="r">—</th></tr></thead>
             <tbody>
               ${cls.map(c => {
                 const taken = bookedIds.indexOf(c.id) > -1;
@@ -1150,7 +1150,7 @@ function viewStaff(){
         <div class="empty" style="${classes.length ? "display:none" : ""}">${t("s_no_class")}</div>
         <table style="${classes.length ? "" : "display:none"}">
           <colgroup><col style="width:14%"><col style="width:28%"><col style="width:18%"><col style="width:24%"><col style="width:16%"></colgroup>
-          <thead><tr><th>${t("s_time")}</th><th>${t("s_class")}</th><th>${t("s_coach")}</th><th>${t("s_cap")}</th><th class="r">&nbsp;</th></tr></thead>
+          <thead><tr><th>${t("s_time")}</th><th>${t("s_class")}</th><th>${t("s_coach")}</th><th>${t("s_cap")}</th><th class="r">—</th></tr></thead>
           <tbody>
             ${classes.map((c, i) => {
               const pct = Math.round((c.booked / c.cap) * 100);
@@ -1176,7 +1176,7 @@ function viewStaff(){
       <div class="scroll">
         <table style="${S.trials.length ? "" : "display:none"}">
           <colgroup><col style="width:30%"><col style="width:38%"><col style="width:32%"></colgroup>
-          <thead><tr><th>${t("s_from")}</th><th>${t("s_slot")}</th><th class="r">&nbsp;</th></tr></thead>
+          <thead><tr><th>${t("s_from")}</th><th>${t("s_slot")}</th><th class="r">—</th></tr></thead>
           <tbody>
             ${S.trials.map((tr, i) => `<tr>
               <td><strong>${tr.name}</strong><br><span style="font-size:11px;color:var(--muted)">${t("s_web")}</span></td>
